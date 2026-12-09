@@ -54,6 +54,17 @@ dependencies {
         implementation "me.shedaniel.cloth:cloth-config-neoforge:$cloth_config_version"
         implementation "dev.architectury:architectury-neoforge:$architectury_version"
     }
+
+    implementation "curse.maven:minecolonies-245506:6443521"
+    implementation "curse.maven:open-parties-and-claims-636608:6476205"
+    implementation('local:ftb-chunks-neoforge:2101.1.8')
+    implementation('local:ftb-library-neoforge:2101.1.12')
+
+    implementation "curse.maven:structurize-298744:9680037"
+    implementation "curse.maven:blockui-522992:9137005"
+    implementation "curse.maven:domum-ornamentum-527361:9394376"
+    implementation "curse.maven:ftb-teams-forge-404468:9434081"
+    implementation "curse.maven:ftb-library-forge-404465:10116940"
 }
 
 sourceSets.main.resources { srcDir 'src/generated/resources' }
